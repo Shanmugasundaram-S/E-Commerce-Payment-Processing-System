@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # E-Commerce Payment Processing System
 
 ## Module 1 – C# Fundamentals and OOPS
@@ -15,7 +14,6 @@ A console-based C# application that demonstrates how an e-commerce checkout syst
 - Dynamic polymorphism using a `List<PaymentProcessor>`
 
 ### Project structure
-```text
 E-Commerce-Payment-Processing-System/
 ├── README.md
 └── ECommercePaymentProcessingSystem/
@@ -70,4 +68,4 @@ This project demonstrates Object-Oriented Programming concepts in C# through an 
 
 ### Objective
 To implement multiple payment methods using abstraction, inheritance, and runtime polymorphism.
->>>>>>> 314282fdf41d8745529ecfb42ef2cb5a54e757ef
+
